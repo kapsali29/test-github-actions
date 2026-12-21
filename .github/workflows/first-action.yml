@@ -6,6 +6,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Print Greeting
-        run: echo "Hello world"
+        run: | 
+            echo "Hello world"
+            echo "Geia sou kosme"
       - name: Print ciao
         run: echo "this is done -- ciao"
